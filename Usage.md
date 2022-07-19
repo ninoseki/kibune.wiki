@@ -1,3 +1,5 @@
+Note: API docs are available on `localhost:{PORT}/redoc`.
+
 ## Create a rule
 
 TODO
